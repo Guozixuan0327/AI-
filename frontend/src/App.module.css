@@ -1,0 +1,68 @@
+.content {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 24px;
+  height: calc(100vh - 100px);
+}
+
+.leftPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cameraSection {
+  flex: 1;
+  min-height: 300px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.controlsSection {
+  flex-shrink: 0;
+}
+
+.rightPanel {
+  height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+    grid-template-rows: 400px 1fr;
+  }
+
+  .leftPanel {
+    flex-direction: row;
+  }
+
+  .cameraSection {
+    flex: 1;
+  }
+
+  .controlsSection {
+    width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    grid-template-rows: auto 1fr;
+    height: auto;
+  }
+
+  .leftPanel {
+    flex-direction: column;
+  }
+
+  .cameraSection {
+    min-height: 250px;
+  }
+
+  .controlsSection {
+    width: 100%;
+  }
+}
